@@ -1,7 +1,8 @@
 {
   "enabledPlugins": {
     "marketing-skills@marketingskills": true,
-    "open-code-review@open-code-review": true
+    "open-code-review@open-code-review": true,
+    "openseo@openseo": true
   },
   "extraKnownMarketplaces": {
     "marketingskills": {
@@ -14,6 +15,12 @@
       "source": {
         "source": "github",
         "repo": "alibaba/open-code-review"
+      }
+    },
+    "openseo": {
+      "source": {
+        "source": "github",
+        "repo": "every-app/open-seo"
       }
     }
   }
