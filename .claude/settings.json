@@ -1,0 +1,20 @@
+{
+  "enabledPlugins": {
+    "marketing-skills@marketingskills": true,
+    "open-code-review@open-code-review": true
+  },
+  "extraKnownMarketplaces": {
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "open-code-review": {
+      "source": {
+        "source": "github",
+        "repo": "alibaba/open-code-review"
+      }
+    }
+  }
+}
